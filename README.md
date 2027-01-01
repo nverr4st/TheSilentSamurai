@@ -1,3 +1,5 @@
+<p align="center"><b>This game is made with AI, except for the writing of the characters and the story.</b></p>
+
 <p align="center">
   <img src="pictures/banner.jpg" alt="The Silent Samurai. Kandata stands before a figure of ice in a frozen cave." width="100%">
 </p>
@@ -41,9 +43,5 @@ Play alone or with a friend.
 You need the setup only once. The launcher keeps the game up to date, and your saved games stay.
 
 **Playing with a friend?** You both need the same version.
-
----
-
-<p align="center"><b>This game is made with AI, except for the writing of the characters and the story.</b></p>
 
 <p align="center"><sub>Made for friends. The other files of a version are for the launcher.</sub></p>
